@@ -1,4 +1,4 @@
-#Design
+##Design
 Due to the nature of web applications, [Augeo](http://augeo.io) uses many different technologies. For instance, [Augeo](http://augeo.io) is a single page application currently running on the MEAN stack. That is [MongoDB](https://www.mongodb.com/), [ExpressJs](http://expressjs.com/), [AngularJs](https://angularjs.org/), and [NodeJs](https://nodejs.org/en/). The client/ front end is written using AngularJs v1.5.3 and communicates with the server via [APIs](https://github.com/bpred754/augeo/tree/master/src/api) written using Node's Express framework. The [APIs](https://github.com/bpred754/augeo/tree/master/src/api) act as 'Controllers', if you're familiar with MVC (Model-View-Controller), and leverage [service](https://github.com/bpred754/augeo/tree/master/src/service) objects to perform business logic. [Augeo](http://augeo.io)'s [database layer](https://github.com/bpred754/augeo/tree/master/src/model) is implemented in MongoDB, a NoSQL solution that works seamlessly with NodeJS since they both employ JavaScript and JSON.
 
 #### A Simple Request
