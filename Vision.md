@@ -41,4 +41,4 @@ Below are a list of potential interfaces/sites that we have thought of. If you h
 * YouTube
 
 #Contribute
-Did our vision inspire you? Give you more ideas that the [Augeo](http://augeo.io) community could benefit from? Head over to our [contributing](http://github.com/bpred754/augeo/wiki/contribute) page to learn more!
+Did our vision inspire you? Give you more ideas that the [Augeo](http://augeo.io) community could benefit from? Head over to our [contributing](https://github.com/bpred754/augeo/blob/master/CONTRIBUTING.md) page to learn more!
