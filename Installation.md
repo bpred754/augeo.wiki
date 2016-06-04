@@ -124,4 +124,10 @@ Finally, when everything is configured and all the test cases are passing, start
 
 Access the login screen with: `http://127.0.0.1:8080/login`
 
-*Note: Twitter's Stream API is disabled for local development. If you would like to test Augeo's Twitter stream capability you will need to update the condition on line 86 of `augeo/server.js` and line 90 of `augeo/api/twitterAPI.js`. 
+# Optional Development Options
+
+#### Twitter Stream API
+Twitter's Stream API is disabled for local development. If you would like to test Augeo's Twitter stream capability you will need to update the condition on line 86 of `augeo/src/server.js` and line 90 of `augeo/src/api/twitterAPI.js`. 
+
+#### SendGrid Email
+Calls to SendGrid's email API are disabled for local development. If you would like to enable this logic you will need to update the conditions on lines 78 and 135 of 'augeo/src/api/user-api.js'. It is also required to enter environment variables for `SENDGRID_USERNAME`, `SENDGRID_PASSWORD`, and `SENDGRID_WELCOME_TEMPLATE`. This information can be obtained by creating an account at SendGrid's [website](http://www.sendgrid.com).
