@@ -113,16 +113,20 @@ For this application, a Procfile is being used to start the app with declared en
 If you do not have a MongoDB instance then I suggest creating a sandbox DB at [mLab](https://mlab.com/), or if you prefer, you can install [MongoDB](https://www.mongodb.com/download-center#community) to your machine and run it locally. 
 
 # Configure Unit Test Execution
-Open `augeo/test/helpers/testConfig.js` and update the `DB_URL`, `TWITTER_CONSUMER_KEY`, `TWITTER_CONSUMER_SECRET`,  `TWITTER_ACCESS_TOKEN`, `TWITTER_ACCESS_TOKEN_SECRET`, and `SCREEN_NAME` fields with your information.
+Open `environment.env` and update the `TEST` field to `true`. Also, add your Twitter screen name and full name to the `TWITTER_SCREEN_NAME` and `TWITTER_FULL_NAME` fields.
 
 In the root directory of augeo, execute the test cases with the following command:      
-`npm test`
+`nf run npm test -e environment.env`
+
+*Note: It might be more convenient to create a separate .env for your unit test execution (e.g., test.env). In this case, make sure to substitute your test environment configuration file into the command above.
 
 # Start Augeo
 Finally, when everything is configured and all the test cases are passing, start Augeo with the following command from the augeo root directory:     
 `nf start -e environment.env`
 
 Access the login screen with: `http://127.0.0.1:8080/login`
+
+*Note: Make sure the `TEST` field in environment.env is set to `false`.
 
 # Optional Development Options
 
