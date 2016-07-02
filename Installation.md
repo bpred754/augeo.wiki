@@ -124,9 +124,13 @@ In the root directory of augeo, execute the test cases with the following comman
 Finally, when everything is configured and all the test cases are passing, start Augeo with the following command from the augeo root directory:     
 `nf start -e environment.env`
 
-Access the login screen with: `http://127.0.0.1:8080/login`
+Access the login screen with: `http://127.0.0.1:8080/login`. *Note: Make sure the `TEST` field in environment.env is set to `false`.
 
-*Note: Make sure the `TEST` field in environment.env is set to `false`.
+Since Augeo utilizes [browserify](https://github.com/substack/node-browserify), it is helpful to spawn 2 separate terminal instances to [watchify](https://github.com/substack/watchify) both client side javascript and css changes. So, in total you should have 3 terminal sessions:
+
+1. `nf start -e environment.env`
+2. `npm run watch-js`
+3. `npm run watch-css`
 
 # Optional Development Options
 
