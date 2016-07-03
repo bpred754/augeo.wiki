@@ -1,5 +1,5 @@
 # Obtain Twitter Tokens
-Augeo requires the use of Twitter's APIs and in order to do so you will need to obtain a set of Twitter access tokens.      
+[Augeo](https://www.augeo.io/login) requires the use of Twitter's APIs and in order to do so you will need to obtain a set of Twitter access tokens.      
 
 1. If you do not have a Twitter account go [here](https://twitter.com/signup?lang=en) and create one     
 2. Next, you will need to go [here](https://apps.twitter.com/) and sign in to create a Twitter application      
@@ -39,7 +39,7 @@ If you see something like 'gcc-4.8' in the list, you should be set. If not, exec
 If all else fails, refer to this site: [http://gcc.gnu.org/install/](http://gcc.gnu.org/install/)
 
 #### Windows
-For Augeo to install correctly, you will need to do the following:
+For [Augeo](https://www.augeo.io/login) to install correctly, you will need to do the following:
 * Install Visual c++ Build Environment
   * Option 1: Install [Visual c++ Build Tools](http://go.microsoft.com/fwlink/?LinkId=691126) using the **Default Install** option
   * Option 2: Install Visual Studio 2015 (or modify an existing installation) and select *Common Tools For Visual c++* during setup. This also works with the free Community and Express for Desktop editions
@@ -121,12 +121,12 @@ In the root directory of augeo, execute the test cases with the following comman
 *Note: It might be more convenient to create a separate .env for your unit test execution (e.g., test.env). In this case, make sure to substitute your test environment configuration file into the command above.
 
 # Start Augeo
-Finally, when everything is configured and all the test cases are passing, start Augeo with the following command from the augeo root directory:     
+Finally, when everything is configured and all the test cases are passing, start the server with the following command from the augeo root directory:     
 `nf start -e environment.env`
 
 Access the login screen with: `http://127.0.0.1:8080/login`. *Note: Make sure the `TEST` field in environment.env is set to `false`.
 
-Since Augeo utilizes [browserify](https://github.com/substack/node-browserify), it is helpful to spawn 2 separate terminal instances to [watchify](https://github.com/substack/watchify) both client side javascript and css changes. So, in total you should have 3 terminal sessions:
+Since [Augeo](https://www.augeo.io/login) utilizes [browserify](https://github.com/substack/node-browserify), it is helpful to spawn 2 separate terminal instances to [watchify](https://github.com/substack/watchify) both client side javascript and css changes. So, in total you should have 3 terminal sessions:
 
 1. `nf start -e environment.env`
 2. `npm run watch-js`
@@ -135,7 +135,7 @@ Since Augeo utilizes [browserify](https://github.com/substack/node-browserify), 
 # Optional Development Options
 
 #### Twitter Stream API
-Twitter's Stream API is disabled for local development. If you would like to test Augeo's Twitter stream capability you will need to update the condition on line 86 of `augeo/src/server.js` and line 90 of `augeo/src/api/twitterAPI.js`. 
+Twitter's Stream API is disabled for local development. If you would like to test [Augeo](https://www.augeo.io/login)'s Twitter stream capability you will need to update the condition on line 86 of `augeo/src/server.js` and line 90 of `augeo/src/api/twitterAPI.js`. 
 
 #### SendGrid Email
 Calls to SendGrid's email API are disabled for local development. If you would like to enable this logic you will need to update the conditions on lines 78 and 135 of 'augeo/src/api/user-api.js'. It is also required to enter environment variables for `SENDGRID_USERNAME`, `SENDGRID_PASSWORD`, and `SENDGRID_WELCOME_TEMPLATE`. This information can be obtained by creating an account at SendGrid's [website](http://www.sendgrid.com).
