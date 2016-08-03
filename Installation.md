@@ -39,15 +39,7 @@ If you see something like 'gcc-4.8' in the list, you should be set. If not, exec
 If all else fails, refer to this site: [http://gcc.gnu.org/install/](http://gcc.gnu.org/install/)
 
 #### Windows
-For [Augeo](https://www.augeo.io/login) to install correctly, you will need to do the following:
-* Install Visual c++ Build Environment
-  * Option 1: Install [Visual c++ Build Tools](http://go.microsoft.com/fwlink/?LinkId=691126) using the **Default Install** option
-  * Option 2: Install Visual Studio 2015 (or modify an existing installation) and select *Common Tools For Visual c++* during setup. This also works with the free Community and Express for Desktop editions
-* Install [Python 2.7](https://www.python.org/downloads/)    
-
-*Note: Windows Vista/ 7 users require .NET Framework 4.5.1
-
-If the above steps didn't work for you, please visit [Microsoft's Node.js Guidelines for Windows](https://github.com/Microsoft/nodejs-guidelines/blob/master/windows-environment.md#compiling-native-addon-modules) for additional tips.
+Install all the required tools and configurations using Microsoft's windows-build-tools by running `npm install -g windows-build-tools` from an elevated PowerShell (run as Administrator). If this doesn't work please visit [Microsoft's Node.js Guidelines for Windows](https://github.com/Microsoft/nodejs-guidelines/blob/master/windows-environment.md#compiling-native-addon-modules) for additional tips.
 
 # Install NVM
 #### Mac OSX and Linux
