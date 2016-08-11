@@ -29,6 +29,7 @@ Below are a list of potential interfaces/sites that we have thought of. If you h
 * GoodReads
 * Instagram
 * LinkedIn
+* Lynda
 * Nike Fuelband
 * Pinterest
 * Reddit
