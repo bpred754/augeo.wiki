@@ -39,6 +39,7 @@ Below are a list of potential interfaces/sites that we have thought of. If you h
 * StackExchange
 * Steam
 * Tumblr
+* Wodify
 * Yelp
 * YouTube
 
