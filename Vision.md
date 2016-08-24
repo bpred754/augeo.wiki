@@ -37,6 +37,7 @@ Below are a list of potential interfaces/sites that we have thought of. If you h
 * SoundCloud
 * SourceForge
 * StackExchange
+* Steam
 * Tumblr
 * Yelp
 * YouTube
