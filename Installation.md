@@ -1,21 +1,3 @@
-# Obtain Twitter Tokens
-[Augeo](https://www.augeo.io/login) requires the use of Twitter's APIs and in order to do so you will need to obtain a set of Twitter access tokens.      
-
-1. If you do not have a Twitter account go [here](https://twitter.com/signup?lang=en) and create one     
-2. Next, you will need to go [here](https://apps.twitter.com/) and sign in to create a Twitter application      
-3. Press the 'Create New App' button      
-4. The name can be anything you want since it will only be used for development purposes and won't be used in production. For example:     
-`brianredd-augeo-dev`        
-5. Fill in a brief description, like:      
-`Twitter app for Augeo development`      
-6. Put in a placeholder for the Website field      
-`https://augeo-placeholder.placeholder`      
-7. Leave the Callback URL field blank     
-8. Read and Agree to the Developer Agreement       
-9. Press 'Create your Twitter Application'   
-
-After creating your new Twitter application make sure the permissions are set to read, write, and direct messages. Finally, generate and note the Consumer Key, Consumer Secret, Access Token, and Access Token Secret as they will be used later to configure the application. 
-
 # Install c++ Compiler
 #### Mac OSX
 If you have XCode installed you can skip this step. If not, then you have a couple of options. You can install XCode (approximately 4GB) within the Apple App Store or just the required Command Line Tools. To install only the Command Line Tools, follow the following instructions:
@@ -100,14 +82,14 @@ Install Bunyan globally - Bunyan is a JSON logging library for node.js services
 `npm install -g bunyan`
 
 # Configure Environment Variables
-For this application, a Procfile is being used to start the app with declared environment variables. In the root directory of the application, open the file named 'environment.env' and add the missing information. This includes: `DB_URL`, `TWITTER_CONSUMER_KEY`, `TWITTER_CONSUMER_SECRET`,  `TWITTER_ACCESS_TOKEN`, and `TWITTER_ACCESS_TOKEN_SECRET`
+For this application, a Procfile is being used to start the app with declared environment variables. In the root directory of the application, open the file named `environment.env` and add the missing information.
 
 If you do not have a MongoDB instance then I suggest creating a sandbox DB at [mLab](https://mlab.com/), or if you prefer, you can install [MongoDB](https://www.mongodb.com/download-center#community) to your machine and run it locally. 
 
-# Configure Unit Test Execution
-Open `environment.env` and update the `TEST` field to `true`. Also, add your Twitter screen name and full name to the `TWITTER_SCREEN_NAME` and `TWITTER_FULL_NAME` fields.
+Refer to the Interface Setup section below on how to obtain the missing information for the Github, SendGrid, and Twitter sections.
 
-In the root directory of augeo, execute the test cases with the following command:      
+# Configure Unit Test Execution
+Open `environment.env` and update the `TEST` field to `true`. In the root directory of augeo, execute the test cases with the following command:      
 `nf run npm test -e environment.env`
 
 *Note: It might be more convenient to create a separate .env for your unit test execution (e.g., test.env). In this case, make sure to substitute your test environment configuration file into the command above.
@@ -124,10 +106,40 @@ Since [Augeo](https://www.augeo.io/login) utilizes [browserify](https://github.c
 2. `npm run watch-js`
 3. `npm run watch-css`
 
-# Optional Development Options
+# Interface Setup
 
-#### Twitter Stream API
-Twitter's Stream API is disabled for local development. If you would like to test [Augeo](https://www.augeo.io/login)'s Twitter stream capability you will need to update the condition on line 86 of `augeo/src/server.js` and line 90 of `augeo/src/api/twitterAPI.js`. 
+#### Github
+To obtain the necessary Github information for the `environment.env` file and to successfully use the Github components of Augeo, please follow the steps below:
+
+1. If you do not have a Github account, create one [here](https://github.com/join?source=header-home)
+2. Once signed up and logged in go to your OAuth Applications in your profile's [Developer Settings](https://github.com/settings/developers) section
+3. Click `Register a new Application` in the top right of the screen
+4. The application name can be anything you want since it will only be used for development purposes and won't be used in production. For example:     
+`brianredd-augeo-dev`
+5. Put `https://www.augeo.io` for the Homepage URL
+6. Give a short description, such as:
+`Github app for Augeo development`  
+7. Put `http://127.0.0.1:8080/github-api/callback` for the Authorization callback URL
+8. Press 'Register Application'
+9. Update Augeo's `environment.env` file
 
 #### SendGrid Email
-Calls to SendGrid's email API are disabled for local development. If you would like to enable this logic you will need to update the conditions on lines 78 and 135 of 'augeo/src/api/user-api.js'. It is also required to enter environment variables for `SENDGRID_USERNAME`, `SENDGRID_PASSWORD`, and `SENDGRID_WELCOME_TEMPLATE`. This information can be obtained by creating an account at SendGrid's [website](http://www.sendgrid.com).
+Calls to SendGrid's email API are disabled for local development. However, it can be enabled by switching the environment variable `ENV` to `prod`. Just beware that this will enable other features that are supposed to be disabled for local development. To develop with SendGrid's API, you will need to create an account at SendGrid's [website](http://www.sendgrid.com) and then update the `environment.env` file with your information.
+
+#### Twitter 
+Developing with the Twitter API requires access tokens. To obtain Twitter access tokens follow the steps below:
+
+1. If you do not have a Twitter account go [here](https://twitter.com/signup?lang=en) and create one     
+2. Next, you will need to go [here](https://apps.twitter.com/) and sign in to create a Twitter application      
+3. Press the 'Create New App' button      
+4. The name can be anything you want since it will only be used for development purposes and won't be used in production. For example:     
+`brianredd-augeo-dev`        
+5. Fill in a brief description, like:      
+`Twitter app for Augeo development`      
+6. Put in a placeholder for the Website field      
+`https://augeo-placeholder.placeholder`      
+7. Leave the Callback URL field blank     
+8. Read and Agree to the Developer Agreement       
+9. Press 'Create your Twitter Application'   
+
+After creating your new Twitter application make sure the permissions are set to read, write, and direct messages. Finally, generate and note the Consumer Key, Consumer Secret, Access Token, and Access Token Secret. This information will need to be updated in the Twitter section of the `environment.env` file.  
