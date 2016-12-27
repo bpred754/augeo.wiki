@@ -41,6 +41,9 @@ The [Event queue](https://github.com/bpred754/augeo/blob/master/src/queue/twitte
 #### Github Event Queue
 The [Github Event Queue](https://github.com/bpred754/augeo/blob/master/src/queue/github-event-queue.js) is used to capture [commits](https://github.com/bpred754/augeo/blob/master/src/model/schema/github/commit.js) pushed by the authenticated [Github](https://github.com) user. This queue is very similar to the [Twitter Event Queue](https://github.com/bpred754/augeo/blob/master/src/queue/twitter-event-queue.js), but instead of executing a [queue-task](https://github.com/bpred754/augeo/blob/master/src/queue-task/github/github-event-task.js) and disregarding it afterwards, a [queue-task](https://github.com/bpred754/augeo/blob/master/src/queue-task/github/github-event-task.js) will be placed back onto the [queue](https://github.com/bpred754/augeo/blob/master/src/queue/github-event-queue.js) to be executed again. We refer to this as a revolving queue. Since [Github](https://github.com) does not have a Stream API, the revolving queue will continuously poll [Github](https://github.com) for updates.
 
+#### Fitbit Event Queue
+The [Fitbit Event Queue](https://github.com/bpred754/augeo/blob/master/src/queue/fitbit-event-queue.js) is a revolving queue very similar to the [Github Event Queue](https://github.com/bpred754/augeo/blob/master/src/queue/github-event-queue.js), but with one major difference. Since Github has a rate limit on an application basis, requests can only be made periodically, no matter which user it is. With the Fitbit API, the rate limit is dependent on the user, not the application. Therefore, a request per user can be made every queue iteration. 
+
 #### Schemas
 MongoDB does not require schemas, however it is a component of the [Mongoose](http://mongoosejs.com/) library which gives structure to documents that reside in the collections. 
 
