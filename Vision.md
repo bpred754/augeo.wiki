@@ -14,7 +14,7 @@ For this feature, [badges](https://github.com/bpred754/augeo/milestones/Feature%
 One of [Augeo](https://www.augeo.io/login)'s biggest draws is its leaderboard system. This gives people the ability to find and connect with leaders in areas that most fascinate them. However, the current filtering system only allows people to search by skill. When the Sub Skill feature is added (mentioned above) it will give users a lot more flexibility in their search, however other opportunities for [enhanced filtering](https://github.com/bpred754/augeo/milestones/Feature%20-%20Enhanced%20Filtering) exist. Such as filtering by a time period. You could find the top 100 people in Photography in the past day, month, year, or all the way back to when [Augeo](https://www.augeo.io/login) first started. Another search option could be location. Say you wanted to start a cooking club, just filter the Food skill by your location to retrieve a list of contacts. This, in our opinion, will be the biggest attraction for people wanting to join [Augeo](https://www.augeo.io/login).
 
 #Interfaces
-Currently, [Augeo](https://www.augeo.io/login) is limited to Twitter and Github's data feed. However, the objective is to incorporate all sorts of [interfaces](https://github.com/bpred754/augeo/issues/2) that can portray a person's skills. For example, when interfaced with Instagram, people can gain photography experience. Or a person can increase their Software rank by contributing to open source projects on GitHub (wink, wink). The possibilities are endless.
+The objective for [Augeo](https://www.augeo.io/login) is to incorporate all sorts of [interfaces](https://github.com/bpred754/augeo/issues/2) that can portray a person's skills. For example, when interfaced with Instagram, people can gain photography experience. Or a person can increase their Software rank by contributing to open source projects on GitHub (wink, wink). The possibilities are endless.
 
 Below are a list of potential interfaces/sites that we have thought of. If you have others in mind, feel free to leave a comment [here](https://github.com/bpred754/augeo/issues/2).
 
@@ -36,17 +36,19 @@ Below are a list of potential interfaces/sites that we have thought of. If you h
 * SourceForge
 * StackExchange
 * Steam
+* Strava
 * Tumblr
 * Wodify
 * Yelp
 * YouTube
 
 ### Current Interfaces
+* FitBit
 * Github
 * Twitter
 
 ### Interfaces in Progress
-* FitBit
+
 
 #Contribute
 Did our vision inspire you? Give you more ideas that the [Augeo](https://www.augeo.io/login) community could benefit from? Head over to our [contributing](https://github.com/bpred754/augeo/blob/master/CONTRIBUTING.md) page to learn more!
